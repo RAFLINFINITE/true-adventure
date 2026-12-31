@@ -1,0 +1,701 @@
+<index class="html"><!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The Little Red Panda Adventure ♡</title>
+
+<link rel="stylesheet" href="./css/style.css">
+
+</head><body><div class="floating-background" id="floatingBackground"></div>
+
+<header class="topbar">
+    <div class="brand">🐼 THE LITTLE RED PANDA ADVENTURE</div>
+    <div class="chapter" id="chapter">A tiny journey made with love ♡</div>
+</header>
+
+<main>
+
+    <!-- OPENING -->
+
+    <section class="screen active" id="opening">
+
+        <div class="opening-content">
+
+            <div class="panda-couple">
+                <div class="panda panda-left">
+                    <div class="ear left"></div>
+                    <div class="ear right"></div>
+                    <div class="face">
+                        <div class="eye left-eye"></div>
+                        <div class="eye right-eye"></div>
+                        <div class="cheek left-cheek"></div>
+                        <div class="cheek right-cheek"></div>
+                        <div class="nose"></div>
+                        <div class="mouth"></div>
+                    </div>
+                    <div class="body"></div>
+                </div>
+
+                <div class="kiss-heart">♥</div>
+
+                <div class="panda panda-right">
+                    <div class="ear left"></div>
+                    <div class="ear right"></div>
+                    <div class="face">
+                        <div class="eye left-eye"></div>
+                        <div class="eye right-eye"></div>
+                        <div class="cheek left-cheek"></div>
+                        <div class="cheek right-cheek"></div>
+                        <div class="nose"></div>
+                        <div class="mouth"></div>
+                    </div>
+                    <div class="body"></div>
+                </div>
+            </div>
+
+            <div class="eyebrow">A LITTLE SURPRISE FOR YOU ♡</div>
+
+            <h1>Ready for loving adventure, dear?</h1>
+
+            <p class="subtitle">
+                A little world made especially with love.
+            </p>
+
+            <button class="primary-btn" onclick="showScreen('letter')">
+                Lets get started! ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FIRST LETTER -->
+
+    <section class="screen" id="letter">
+
+        <div class="section-heading">
+            <span class="small-label">A SPECIAL MESSAGE</span>
+            <h2>A little letter for you ♡</h2>
+            <p>Tap the envelope to open it!</p>
+        </div>
+
+        <div class="envelope-wrapper">
+
+            <div class="envelope" id="firstEnvelope" onclick="openFirstLetter()">
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">♥</div>
+                <div class="envelope-label">FOR JIHAN</div>
+            </div>
+
+        </div>
+
+        <div class="paper hidden" id="firstPaper">
+
+            <h3>Dear Jihan ♡</h3>
+
+            <p>
+                You know this is my website right? So here the thing
+                and some rules that you must follow it.
+                Don’t worry this is 100% safe and made with all my love.
+            </p>
+
+            <ol>
+                <li>Please read the messages CAREFULLY</li>
+                <li>Don’t give up easily</li>
+                <li>There is codes and CLUE</li>
+            </ol>
+
+            <p class="signature">Bye. -Rafli, 23 Dec.</p>
+
+            <button class="primary-btn" onclick="showScreen('riddle1')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIDDLE 1 -->
+
+    <section class="screen" id="riddle1">
+
+        <div class="mystery-card">
+
+            <span class="small-label">LITTLE MYSTERY 01</span>
+
+            <h2>The Missing Name</h2>
+
+            <p>
+                Bacalah kalimat berikut dengan teliti:
+            </p>
+
+            <div class="riddle-text">
+                "Pagi datang, matahari bersinar, burung bernyanyi."
+            </div>
+
+            <p>
+                Berapa jumlah kata yang menunjukkan sesuatu
+                yang bisa dilihat di langit pada kalimat tersebut?
+            </p>
+
+            <input type="text" id="answer1" placeholder="Your answer...">
+
+            <p class="clue">Clue: jawaban hanya berupa satu angka.</p>
+
+            <button class="primary-btn" onclick="checkAnswer(1, '0')">
+                Kirim jawaban ♡
+            </button>
+
+            <p class="feedback" id="feedback1"></p>
+
+            <button class="next-btn hidden" id="next1" onclick="showScreen('riddle2')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIDDLE 2 -->
+
+    <section class="screen" id="riddle2">
+
+        <div class="mystery-card">
+
+            <span class="small-label">LITTLE MYSTERY 02</span>
+
+            <h2>Word Detective</h2>
+
+            <p>
+                Perhatikan kalimat berikut:
+            </p>
+
+            <div class="riddle-text">
+                "Aku membaca buku, menulis cerita, dan menggambar."
+            </div>
+
+            <p>
+                Ada berapa kegiatan berbeda yang disebutkan
+                dalam kalimat tersebut?
+            </p>
+
+            <input type="text" id="answer2" placeholder="Your answer...">
+
+            <p class="clue">Clue: jawaban hanya berupa satu angka.</p>
+
+            <button class="primary-btn" onclick="checkAnswer(2, '3')">
+                Kirim jawaban ♡
+            </button>
+
+            <p class="feedback" id="feedback2"></p>
+
+            <button class="next-btn hidden" id="next2" onclick="showScreen('riddle3')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIDDLE 3 -->
+
+    <section class="screen" id="riddle3">
+
+        <div class="mystery-card">
+
+            <span class="small-label">LITTLE MYSTERY 03</span>
+
+            <h2>The Hidden Letter</h2>
+
+            <p>
+                Perhatikan susunan kata berikut:
+            </p>
+
+            <div class="riddle-text">
+                "Bunga mekar indah di taman."
+            </div>
+
+            <p>
+                Berapa jumlah huruf vokal yang terdapat
+                pada kata "di"?
+            </p>
+
+            <input type="text" id="answer3" placeholder="Your answer...">
+
+            <p class="clue">Clue: jawaban hanya berupa satu angka.</p>
+
+            <button class="primary-btn" onclick="checkAnswer(3, '1')">
+                Kirim jawaban ♡
+            </button>
+
+            <p class="feedback" id="feedback3"></p>
+
+            <button class="next-btn hidden" id="next3" onclick="showScreen('riddle4')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIDDLE 4 -->
+
+    <section class="screen" id="riddle4">
+
+        <div class="mystery-card">
+
+            <span class="small-label">LITTLE MYSTERY 04</span>
+
+            <h2>Count the Words</h2>
+
+            <p>
+                Bacalah kalimat berikut:
+            </p>
+
+            <div class="riddle-text">
+                "Kucing kecil tidur di bawah meja."
+            </div>
+
+            <p>
+                Berapa jumlah kata yang menunjukkan
+                sebuah benda pada kalimat tersebut?
+            </p>
+
+            <input type="text" id="answer4" placeholder="Your answer...">
+
+            <p class="clue">Clue: jawaban hanya berupa satu angka.</p>
+
+            <button class="primary-btn" onclick="checkAnswer(4, '2')">
+                Kirim jawaban ♡
+            </button>
+
+            <p class="feedback" id="feedback4"></p>
+
+            <button class="next-btn hidden" id="next4" onclick="showScreen('garden')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- GARDEN -->
+
+    <section class="screen garden-screen" id="garden">
+
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="cloud cloud-three"></div>
+
+        <div class="garden-content">
+
+            <span class="small-label">A SECRET GARDEN</span>
+
+            <h1>Welcome to our little garden!</h1>
+
+            <p>
+                You found all the clues.
+                But your adventure isn't over yet.
+            </p>
+
+            <div class="flower-field">
+                🌷 🌼 🌸 🌻 🌹 🌺 🌷 🌼
+            </div>
+
+            <button class="primary-btn" onclick="showScreen('pin')">
+                Continue your adventure →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIN -->
+
+    <section class="screen" id="pin">
+
+        <div class="mystery-card pin-card">
+
+            <div class="pin-icon">🔐</div>
+
+            <span class="small-label">SECRET ACCESS</span>
+
+            <h2>Unlock the next adventure</h2>
+
+            <p>
+                Masukkan empat angka yang sudah kamu temukan.
+            </p>
+
+            <div class="pin-inputs">
+
+                <input maxlength="1" class="pin-digit" inputmode="numeric">
+                <input maxlength="1" class="pin-digit" inputmode="numeric">
+                <input maxlength="1" class="pin-digit" inputmode="numeric">
+                <input maxlength="1" class="pin-digit" inputmode="numeric">
+
+            </div>
+
+            <button class="primary-btn" onclick="checkPin()">
+                Unlock ♡
+            </button>
+
+            <p class="feedback" id="pinFeedback"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- GAME INTRO -->
+
+    <section class="screen" id="gameIntro">
+
+        <div class="panda panda-single">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+            <div class="face">
+                <div class="eye left-eye"></div>
+                <div class="eye right-eye"></div>
+                <div class="cheek left-cheek"></div>
+                <div class="cheek right-cheek"></div>
+                <div class="nose"></div>
+                <div class="mouth"></div>
+            </div>
+            <div class="body"></div>
+        </div>
+
+        <span class="small-label">A LITTLE CHALLENGE</span>
+
+        <h1>Selesaikan game ini!</h1>
+
+        <div class="game-instructions">
+
+            <p>♡ Tangkap 20 hati merah.</p>
+            <p>🌸 Tangkap 20 bunga.</p>
+            <p>🕷️ Hindari laba-laba yang jatuh!</p>
+
+        </div>
+
+        <p>
+            Jangan sampai laba-labanya masuk ke keranjangmu!
+        </p>
+
+        <button class="primary-btn" onclick="startGame()">
+            Let's play! ♡
+        </button>
+
+    </section>
+
+
+    <!-- GAME -->
+
+    <section class="screen" id="gameScreen">
+
+        <h2>Catch the love! ♡</h2>
+
+        <div class="score-board">
+
+            <div>❤️ <span id="heartScore">0</span>/20</div>
+            <div>🌸 <span id="flowerScore">0</span>/20</div>
+
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+        <div class="game-controls">
+            <button id="leftControl">←</button>
+            <button id="rightControl">→</button>
+        </div>
+
+        <p class="game-tip">
+            Gunakan tombol panah kiri dan kanan pada keyboard
+            atau tombol di layar.
+        </p>
+
+        <div class="game-overlay hidden" id="gameOver">
+
+            <h2>Oh no! 🕷️</h2>
+
+            <p>Oops! Laba-labanya tertangkap.</p>
+
+            <button class="primary-btn" onclick="startGame()">
+                Try again ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- VICTORY -->
+
+    <section class="screen victory-screen" id="victory">
+
+        <div class="confetti" id="confetti"></div>
+
+        <div class="victory-panda">
+            🐼❤️
+        </div>
+
+        <h1 class="victory-title">You did it!</h1>
+
+        <p>You completed the little adventure!</p>
+
+        <button class="primary-btn" onclick="showScreen('ending')">
+            Next →
+        </button>
+
+    </section>
+
+
+    <!-- ENDING -->
+
+    <section class="screen" id="ending">
+
+        <div class="ending-panda">
+            🐼
+        </div>
+
+        <h1>This is your end of this journey.</h1>
+
+        <p>
+            But maybe the sweetest things are waiting
+            at the end.
+        </p>
+
+        <button class="primary-btn" onclick="showScreen('treasure')">
+            Discover your surprise ♡
+        </button>
+
+    </section>
+
+
+    <!-- TREASURE -->
+
+    <section class="screen" id="treasure">
+
+        <span class="small-label">A TREASURE FOR YOU</span>
+
+        <h1>Choose your little treasure ♡</h1>
+
+        <p>Tap one of the treasure chests!</p>
+
+        <div class="treasure-boxes">
+
+            <button class="treasure" onclick="openTreasure()">
+                <span>🎁</span>
+                <small>Treasure 01</small>
+            </button>
+
+            <button class="treasure" onclick="openTreasure()">
+                <span>🎁</span>
+                <small>Treasure 02</small>
+            </button>
+
+        </div>
+
+        <div class="treasure-envelope hidden" id="treasureEnvelope">
+
+            <div class="envelope" onclick="openFinalLetter()">
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">♥</div>
+                <div class="envelope-label">OPEN ME</div>
+            </div>
+
+            <p>There's something inside for you ♡</p>
+
+        </div>
+
+        <div class="paper hidden" id="finalPaper">
+
+            <h2>Happy new year.</h2>
+
+            <div class="long-letter">
+
+                Makasih karena udah lahir dan pernah
+                singgah di hidup gw, mungkin kata maaf
+                gak akan ada habisnya karena udah banyak
+                kesalahan gw yang bikin lu kecewa.
+
+                Gw selalu berharap bahwa semua usaha
+                usaha lu akan terbalas dengan sangat
+                baik nantinya, rasa capek lu, rasa sedih
+                lu, dan jenuh lu bakal tergantikan sama
+                hal hal yang sangat baik.
+
+                Makasih karena enggak cuma cantik doang
+                tapi juga teredukasi dengan sangat baik
+                yang tentu aja hal tersebut ngebuat gw
+                selalu bangga sama lu.
+
+                Ada atau enggaknya gw di hidup lu
+                sekarang ataupun kedepannya, gw berharap
+                itu gak mempengaruhi kehidupan lu secara
+                signifikan.
+
+                Kalo suatu saat dunia lu runtuh karena
+                hal buruk menimpa lu dan ngebuat lu hilang
+                arah, tolong jangan nyakitin diri lu dalam
+                bentuk apapun, tetap makan tiga kali sehari,
+                dan bersosialisasi.
+
+                Tumpahin aja semua kesedihan lu ke orang
+                yang terpercaya kalo hal tersebut bisa
+                ngebuat lu merasa lebih baik.
+
+                <br><br>
+
+                - Rafli to Jihan.
+
+            </div>
+
+            <button class="primary-btn" onclick="showScreen('recipe')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECIPE -->
+
+    <section class="screen" id="recipe">
+
+        <div class="paper recipe-paper">
+
+            <span class="small-label">A LITTLE GIFT FROM RAFli</span>
+
+            <h2>Nasi goreng kampung</h2>
+
+            <p class="signature">by Rafli</p>
+
+            <h3>Bahan:</h3>
+
+            <ol>
+                <li>Bawang merah 3 biji</li>
+                <li>Bawang putih 1 biji</li>
+                <li>Cabe merah/rawit 3 biji (opsional)</li>
+                <li>Royco</li>
+                <li>Garem</li>
+                <li>Minyak/margarin</li>
+                <li>Nasi (jangan yang lembek)</li>
+            </ol>
+
+            <h3>Cara masak:</h3>
+
+            <ol>
+                <li>
+                    Panasin wajan pake 2 sdm minyak/margarin
+                    (api kecil).
+                </li>
+
+                <li>
+                    Iris semua bawang/cabe
+                    (blender halus aja kalo mau gampang).
+                </li>
+
+                <li>
+                    Kalo wajan udah panas masukin yg udh di
+                    iris/blender tadi dan tambahin royco sejumput
+                    di lebihin dikit + tambah garem sejumput terus
+                    aduk aja sampe keliatan agak keemas an
+                    (jangan sampe gosong).
+                </li>
+
+                <li>
+                    Masukin nasi terus aduk aduk abis itu tambahin
+                    royco sedikit sedikit secara bertahap sambil
+                    lu cobain apakah udh pas atau belum + tambahin
+                    sejumput garem. Kalo ngerasa wajannya lengket
+                    tambahin minyak sedikit demi sedikit sampe lu
+                    ngerasa udh gk lengket, tapi JANGAN sampe
+                    nasgornya berminyak sampe minyaknya netes netes.
+                </li>
+
+                <li>
+                    Aduk sampe lu rasa semuanya oke dan udh
+                    kecampur rata baru sajiin di piring.
+                </li>
+
+                <li>
+                    Ceplokin telor di mangkok + kasih irisan
+                    daun bawang ijo + royco sedikit terus aduk
+                    sambil lu cocol rasa telornya udh oke blom
+                    buat di goreng, kalo udh pas baru goreng
+                    di wajan bekas nasgor tadi (tambahin minyak
+                    dikit aja kalo lengket).
+                </li>
+            </ol>
+
+            <button class="primary-btn" onclick="showScreen('physics')">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHYSICS -->
+
+    <section class="screen" id="physics">
+
+        <div class="physics-card">
+
+            <div class="physics-decoration">⚛️</div>
+
+            <h1>
+                Ampere Henry O2 Volt Electron U in every universe.
+            </h1>
+
+            <p>- Rafli sponsored by physics and chemistry.</p>
+
+            <button class="primary-btn" onclick="showScreen('final')">
+                Close ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+
+    <section class="screen final-screen" id="final">
+
+        <div class="final-hill"></div>
+
+        <div class="final-panda">
+            🐼
+        </div>
+
+        <div class="final-sign">
+            <h2>
+                You are loved and matter.
+            </h2>
+
+            <p>
+                Seems like he loves you so much!
+            </p>
+        </div>
+
+        <div class="final-footer">
+            Made with love by Rafli ♡
+        </div>
+
+    </section>
+
+</main>
+
+<script src="./js/script.js"></script>
+
+</body>
+</html>
+</index>
